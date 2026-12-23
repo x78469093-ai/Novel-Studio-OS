@@ -1,5 +1,3 @@
-# Novel-Studio-OS
-Open-source Al-assisted novel writing and quality management system
 Novel Studio OS — Public Preview v0.1.0
 
 An AI-assisted novel writing and quality management workspace designed for independent authors.
